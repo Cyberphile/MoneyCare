@@ -1,0 +1,31 @@
+{
+  "trained_at": "2026-04-16T23:00:10.963264+00:00",
+  "samples": 48000,
+  "synthetic_samples": 18000,
+  "real_world_samples": 30000,
+  "metrics": {
+    "risk_accuracy": 0.9118,
+    "risk_f1_macro": 0.9118,
+    "score_mae": 4.8449
+  },
+  "feature_names": [
+    "income",
+    "expenses",
+    "debt",
+    "savings",
+    "emergency_fund_months",
+    "tx_inflow",
+    "tx_outflow",
+    "tx_count",
+    "savings_rate",
+    "expense_ratio",
+    "debt_to_income",
+    "fixed_obligation_ratio",
+    "discretionary_ratio",
+    "income_stability",
+    "net_cashflow_trend"
+  ],
+  "dataset_path": "C:\\Users\\Taniya\\Downloads\\MoneyCare\\backend\\data\\synthetic_financial_dataset.csv",
+  "real_world_dataset_path": "C:\\Users\\Taniya\\Downloads\\MoneyCare\\backend\\data\\default of credit card clients.xls",
+  "real_world_dataset_name": "UCI Default of Credit Card Clients"
+}

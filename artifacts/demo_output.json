@@ -1,0 +1,286 @@
+{
+  "profile_status": 200,
+  "upload": {
+    "inserted": 0,
+    "duplicates_skipped": 5,
+    "unknown_categories": 0
+  },
+  "ml_train": {
+    "trained_at": "2026-03-07T18:53:27.622606+00:00",
+    "samples": 1400,
+    "metrics": {
+      "risk_accuracy": 0.8571,
+      "risk_f1_macro": 0.8034,
+      "score_mae": 4.3067
+    }
+  },
+  "checkup": {
+    "report": {
+      "score": 63,
+      "risk_level": "medium",
+      "key_issues": [
+        "Debt level is high relative to annual income."
+      ],
+      "recommendations": [
+        {
+          "title": "Build emergency fund to 6 months",
+          "priority": "high",
+          "impact": "Reduces shock risk from job or medical events.",
+          "action_steps": [
+            "Open recurring deposit (RD) for disciplined saving.",
+            "Consider PMJJBY / PMSBY for low-cost risk cover in India."
+          ]
+        },
+        {
+          "title": "Use tax-efficient long-term investment options",
+          "priority": "low",
+          "impact": "Potentially improves long-term wealth and tax efficiency.",
+          "action_steps": [
+            "Review ELSS/PPF/NPS allocation based on risk profile.",
+            "Set annual rebalancing reminder."
+          ]
+        }
+      ],
+      "monthly_snapshot": {
+        "income": 90000.0,
+        "expenses": 54000.0,
+        "debt": 210000.0,
+        "savings": 175000.0,
+        "savings_rate": 0.4
+      }
+    },
+    "confidence": 0.72,
+    "warning_banner": "AI-generated insights. This is not financial advice.",
+    "ml_insights": {
+      "score": 61,
+      "risk_level": "medium",
+      "confidence": 0.9539,
+      "feature_vector": {
+        "income": 90000.0,
+        "expenses": 54000.0,
+        "debt": 210000.0,
+        "savings": 175000.0,
+        "emergency_fund_months": 2.5,
+        "tx_inflow": 90000.0,
+        "tx_outflow": 36800.0,
+        "tx_count": 5.0,
+        "savings_rate": 0.4,
+        "expense_ratio": 0.6,
+        "debt_to_income": 0.19444444444444445
+      }
+    },
+    "rule_based_score": 64,
+    "score_breakdown": {
+      "weights": {
+        "savings_rate": 30,
+        "debt_to_income": 25,
+        "expense_stability": 20,
+        "emergency_fund": 15,
+        "transaction_behavior": 10
+      },
+      "weighted_points": {
+        "savings_rate": 30.0,
+        "debt_to_income": 18.92,
+        "expense_stability": 0.0,
+        "emergency_fund": 6.25,
+        "transaction_behavior": 8.91
+      },
+      "factor_scores": {
+        "savings_rate": 1.0,
+        "debt_to_income": 0.7569444444444444,
+        "expense_stability": 0.0,
+        "emergency_fund": 0.4166666666666667,
+        "transaction_behavior": 0.8913043478260869
+      },
+      "derived_metrics": {
+        "savings_rate": 0.4,
+        "debt_to_income": 0.1944,
+        "expense_volatility": 0.8519,
+        "food_spend_share": 0.1087
+      }
+    },
+    "explainability": {
+      "weakest_factors": [
+        {
+          "factor": "expense_stability",
+          "points": 0.0
+        },
+        {
+          "factor": "emergency_fund",
+          "points": 6.25
+        }
+      ],
+      "strongest_factors": [
+        {
+          "factor": "debt_to_income",
+          "points": 18.92
+        },
+        {
+          "factor": "savings_rate",
+          "points": 30.0
+        }
+      ],
+      "summary": "expense stability is reducing the score ; emergency fund is reducing the score ; debt to income is supporting the score ; savings rate is supporting the score"
+    },
+    "goal_projection": [
+      {
+        "title": "Emergency fund",
+        "target_amount": 300000.0,
+        "current_savings": 175000.0,
+        "remaining_amount": 125000.0,
+        "estimated_months": 4
+      }
+    ]
+  },
+  "latest": {
+    "latest": {
+      "id": 2,
+      "created_at": "2026-03-07 18:53:27",
+      "report": {
+        "score": 63,
+        "risk_level": "medium",
+        "key_issues": [
+          "Debt level is high relative to annual income."
+        ],
+        "recommendations": [
+          {
+            "title": "Build emergency fund to 6 months",
+            "priority": "high",
+            "impact": "Reduces shock risk from job or medical events.",
+            "action_steps": [
+              "Open recurring deposit (RD) for disciplined saving.",
+              "Consider PMJJBY / PMSBY for low-cost risk cover in India."
+            ]
+          },
+          {
+            "title": "Use tax-efficient long-term investment options",
+            "priority": "low",
+            "impact": "Potentially improves long-term wealth and tax efficiency.",
+            "action_steps": [
+              "Review ELSS/PPF/NPS allocation based on risk profile.",
+              "Set annual rebalancing reminder."
+            ]
+          }
+        ],
+        "monthly_snapshot": {
+          "income": 90000.0,
+          "expenses": 54000.0,
+          "debt": 210000.0,
+          "savings": 175000.0,
+          "savings_rate": 0.4
+        }
+      },
+      "confidence": 0.72,
+      "warning_banner": "AI-generated insights. This is not financial advice.",
+      "ml_insights": {
+        "score": 61,
+        "risk_level": "medium",
+        "confidence": 0.9539,
+        "feature_vector": {
+          "income": 90000.0,
+          "expenses": 54000.0,
+          "debt": 210000.0,
+          "savings": 175000.0,
+          "emergency_fund_months": 2.5,
+          "tx_inflow": 90000.0,
+          "tx_outflow": 36800.0,
+          "tx_count": 5.0,
+          "savings_rate": 0.4,
+          "expense_ratio": 0.6,
+          "debt_to_income": 0.19444444444444445
+        }
+      }
+    }
+  },
+  "history_count": 2,
+  "metrics": {
+    "available": true,
+    "metadata": {
+      "trained_at": "2026-03-07T18:53:27.622606+00:00",
+      "samples": 1400,
+      "metrics": {
+        "risk_accuracy": 0.8571,
+        "risk_f1_macro": 0.8034,
+        "score_mae": 4.3067
+      },
+      "feature_names": [
+        "income",
+        "expenses",
+        "debt",
+        "savings",
+        "emergency_fund_months",
+        "tx_inflow",
+        "tx_outflow",
+        "tx_count",
+        "savings_rate",
+        "expense_ratio",
+        "debt_to_income"
+      ]
+    }
+  },
+  "analytics": {
+    "spending_distribution": [
+      {
+        "category": "housing",
+        "amount": 22000.0,
+        "share": 0.5978
+      },
+      {
+        "category": "debt_payment",
+        "amount": 9000.0,
+        "share": 0.2446
+      },
+      {
+        "category": "food",
+        "amount": 4000.0,
+        "share": 0.1087
+      },
+      {
+        "category": "transport",
+        "amount": 1800.0,
+        "share": 0.0489
+      }
+    ],
+    "category_wise_spending": [
+      {
+        "category": "housing",
+        "amount": 22000.0,
+        "share": 0.5978
+      },
+      {
+        "category": "debt_payment",
+        "amount": 9000.0,
+        "share": 0.2446
+      },
+      {
+        "category": "food",
+        "amount": 4000.0,
+        "share": 0.1087
+      },
+      {
+        "category": "transport",
+        "amount": 1800.0,
+        "share": 0.0489
+      }
+    ],
+    "savings_vs_expenses_trend": [
+      {
+        "month": "2026-03",
+        "expenses": 36800.0,
+        "savings": 53200.0
+      }
+    ],
+    "score_trend": [
+      {
+        "created_at": "2026-03-07 09:45:40",
+        "score": 60,
+        "risk_level": "medium"
+      },
+      {
+        "created_at": "2026-03-07 18:53:27",
+        "score": 63,
+        "risk_level": "medium"
+      }
+    ]
+  }
+}

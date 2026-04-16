@@ -1,0 +1,23 @@
+Recommended real-world dataset for hybrid training:
+
+1. Dataset name:
+   UCI Default of Credit Card Clients
+
+2. Official source:
+   https://archive.ics.uci.edu/dataset/350/defaultofcreditcardclients
+
+3. Download one of these files and place it in this folder using one of these names:
+   - default_of_credit_card_clients.xls
+   - default_of_credit_card_clients.xlsx
+   - default_of_credit_card_clients.csv
+   - UCI_Credit_Card.csv
+
+4. How the project uses it:
+   - synthetic_financial_dataset.csv remains the base dataset
+   - the UCI credit card dataset is mapped into the project's financial-risk features
+   - training then uses both datasets together in hybrid mode
+
+5. Why this dataset was selected:
+   - official UCI source
+   - strong credit-risk and repayment behavior signals
+   - suitable for risk classification and score modeling

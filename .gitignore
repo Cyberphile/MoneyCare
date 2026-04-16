@@ -1,0 +1,20 @@
+﻿# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+backend/.pytest_cache/
+backend/pytest-cache-files-*/
+
+# Node
+node_modules/
+frontend/dist/
+
+# Data
+*.db
+backend/tests/test_moneycare.db
+.env
+backend/.env
+backend/data/~$*
+frontend/.env
+backend/app/ml_models/*.joblib

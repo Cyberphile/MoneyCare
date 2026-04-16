@@ -1,0 +1,16 @@
+date,description,amount,category
+2026-03-01,Salary Credit,90000,salary
+2026-03-02,Apartment Rent,-25000,rent
+2026-03-03,Groceries Supermarket,-4500,groceries
+2026-03-04,Fuel Station,-2200,fuel
+2026-03-05,Home Loan EMI,-10000,loan
+2026-03-06,Electricity Bill,-1800,electricity
+2026-03-07,Internet Recharge,-999,internet
+2026-03-08,Movie Night,-750,entertainment
+2026-03-09,Restaurant Dinner,-1300,restaurant
+2026-03-10,SIP Investment,-5000,sip
+2026-03-11,Medical Store,-1200,medical
+2026-03-12,Mobile Bill,-699,mobile bill
+2026-03-13,Shopping Mall,-2800,shopping
+2026-03-14,Train Ticket,-1450,train
+2026-03-15,Freelance Payment,12000,bonus
